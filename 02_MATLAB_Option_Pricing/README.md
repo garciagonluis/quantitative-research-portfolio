@@ -1,4 +1,4 @@
-Financial Option Pricing Using MATLAB
+# Financial Option Pricing Using MATLAB
 
 This project contains MATLAB implementations of financial option pricing models using binomial tree methods.
 
@@ -12,6 +12,6 @@ Asian options
 
 Binomial tree modelling
 
-Programming Language
+# Programming Language
 
 MATLAB
