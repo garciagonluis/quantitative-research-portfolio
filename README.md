@@ -26,22 +26,24 @@ environmental and economic research questions.
 
 ## Research Areas
 
-1. Gender and Labour Markets
-2. European Social Values and EVS
-3. Environmental and ESG Indicators
-4. Electric Vehicles and Energy Transition
-5. Econometrics and Causal Inference
-6. Structural Equation Modelling
+
+- European Social Values and EVS
+- MATLAB Option pricing examples
+- Gender and Labour Markets
+- Environmental and ESG Indicators
+- Electric Vehicles and Energy Transition
+- Econometrics and Causal Inference
+- Structural Equation Modelling
 
 ## Research Projects
 
 | Project | Methods | Software |
 |---|---|---|
-| EVS Gender Attitudes | Regression, SEM | SPSS, R, Stata |
+| EVS Gender Attitudes | Regression, logit | SPSS, R, Stata |
 | Gender Labour Markets | Panel data | Python, SQL, Stata |
 | Environmental Indicators | Time series | Python, R, MATLAB |
 | Electric Vehicles | Comparative analysis | SQL, Python |
-| SEM Research | CFA, SEM, mediation | R, SPSS Amos |
+| SEM Research | CFA, SEM, mediation | R, SPSS Amos |  
 
 ## Research Principles
 
