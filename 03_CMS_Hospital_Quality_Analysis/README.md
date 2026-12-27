@@ -1,12 +1,12 @@
-CMS Hospital Quality Analysis and Prediction
+**CMS Hospital Quality Analysis and Prediction**
 
-Project Overview
+**Project Overview**
 
 This project explores hospital quality and performance using publicly available data from the Centers for Medicare & Medicaid Services (CMS).
 
 The objective is to investigate relationships between hospital characteristics and overall hospital ratings, and develop a machine learning model to classify hospitals into High Quality (4–5 stars) and Lower Quality (1–3 stars).
 
-Research Questions
+**Research Questions**
 
 What characteristics distinguish highly rated hospitals from lower-rated hospitals?
 
@@ -16,7 +16,7 @@ Is emergency services availability associated with hospital ratings?
 
 Can machine learning classify hospitals according to their overall ratings?
 
-Dataset
+**Dataset**
 
 Source: CMS Hospital General Information
 
@@ -26,7 +26,7 @@ The dataset contains information about hospital type, ownership, location, emerg
 
 Dataset source: https://data.cms.gov/
 
-Methodology
+**Methodology**
 
 The project follows the CRISP-DM methodology:
 
@@ -104,12 +104,12 @@ Associations do not establish causation.
 
 Predictive performance should be interpreted cautiously.
 
-Project Files
+**Project Files**
 
 CMS_Hospital_Quality_Analysis.ipynb – Complete data analysis and machine learning workflow.
 
 visualizations/ – Final project dashboard.
 
-Author
+**Author**
 
 Luis Garcia
