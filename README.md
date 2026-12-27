@@ -43,7 +43,8 @@ environmental and economic research questions.
 | Gender Labour Markets | Panel data | Python, SQL, Stata |
 | Environmental Indicators | Time series | Python, R, MATLAB |
 | Electric Vehicles | Comparative analysis | SQL, Python |
-| SEM Research | CFA, SEM, mediation | R, SPSS Amos |  
+| SEM Research | CFA, SEM, mediation | R, SPSS Amos |
+| CMS Hospital Quality Analysis | Exploratory data analysis, classification, Random Forest | Python, Pandas, Scikit-learn |
 
 ## Research Principles
 
