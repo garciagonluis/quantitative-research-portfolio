@@ -1,37 +1,35 @@
 # Can We Predict Hospital Quality Using Data Science?
 
-Hospital quality ratings matter to patients, healthcare professionals and policymakers. But can hospital characteristics help explain these ratings, and can machine learning predict which hospitals receive higher ratings?
+Hospital quality ratings matter to patients, healthcare professionals and policymakers. But can data science help us understand what distinguishes highly rated hospitals from lower-rated ones?
 
-For this project, I analysed the CMS Hospital General Information dataset, which originally contained 5,435 records and 38 columns. Using Python in Google Colab, I explored hospital ownership, hospital type, emergency services, location and other institutional characteristics.
+For this project, I analysed the CMS Hospital General Information dataset, which originally contained 5,435 records and 38 columns. Using Python and Google Colab, I explored hospital ownership, hospital type, emergency services, geographical location and other institutional characteristics.
 
 ## 1. Which Features Matter?
 
-The Random Forest model used five predictors: hospital type, hospital ownership, emergency services availability, state and the hospital's birthing-friendly designation. These variables describe organisational structure, services and geographical context. The model's feature-importance results help identify which variables contributed most to its predictions. However, importance indicates predictive contribution, not causation.
+I developed a Random Forest classification model using five predictors: hospital type, hospital ownership, emergency services availability, state and birthing-friendly designation.
+
+The feature-importance analysis identified two encoded categories of the birthing-friendly designation among the most important individual features, with importance scores of 0.0418 and 0.0417. Voluntary non-profit ownership (0.0348), proprietary ownership (0.0316), acute care hospital type (0.0270) and the state of Indiana (0.0267) also ranked highly.
+
+These results suggest that organisational, geographical and service-related characteristics contribute information to the model's predictions. Feature importance measures predictive contribution, however, and does not establish causation.
 
 ## 2. What Unusual or Creative Insights Can We Find?
 
-An interesting aspect of the analysis is that hospital quality cannot necessarily be understood through one characteristic alone. Ownership, hospital type and emergency services provide different perspectives on hospital organisation. Comparing these characteristics with rating distributions can reveal patterns that may be overlooked when considering overall ratings in isolation.
+An interesting finding is the prominence of the birthing-friendly designation in the model's feature rankings. Ownership categories also appear among the leading features, suggesting that organisational differences may help distinguish hospital rating categories. The appearance of a state-specific feature highlights the potential relevance of geographical context.
 
-The analysis also raises an important question: do geographical and organisational characteristics provide enough information to distinguish highly rated hospitals?
+These patterns raise questions about how hospital characteristics relate to quality ratings, although they do not prove that any particular characteristic determines hospital quality.
 
 ## 3. How Accurate Is the Model?
 
-I trained a Random Forest classifier to distinguish between High Quality hospitals (four or five stars) and Lower Quality hospitals (one to three stars).
-
-The model achieved **60.57% accuracy**, with **52.86% precision**, **55.64% recall** and an **F1-score of 54.21%**. The majority-class baseline was **58.04%**, meaning the model improved accuracy by **2.52 percentage points**. This is a modest improvement, indicating limited predictive power.
+The model classified hospitals as High Quality (four or five stars) or Lower Quality (one to three stars). It achieved **60.57% accuracy**, **52.86% precision**, **55.64% recall** and an **F1-score of 54.21%**. The majority-class baseline was **58.04%**, so the model improved accuracy by **2.52 percentage points**. This represents a modest predictive improvement.
 
 ## 4. What Happens in a Predictive Scenario?
 
-To demonstrate the model's practical application, I created a hypothetical hospital profile using the most frequent values for the five selected characteristics in the cleaned dataset.
-
-The Random Forest model predicted that this hypothetical hospital belonged to the **High Quality** category, with a probability of **62.42%**. The probability assigned to Lower Quality was **37.58%**.
-
-This scenario illustrates how machine learning can generate predictions from hospital characteristics. However, it is an illustrative prediction, not a guarantee of actual hospital performance or an official CMS assessment.
+I created a hypothetical hospital profile using the most frequent values for the five selected characteristics. The model predicted **High Quality**, assigning a probability of **62.42%**, compared with **37.58%** for Lower Quality. This illustrates how machine learning can generate predictions, but it is not an official CMS rating or a guarantee of actual performance.
 
 ## Limitations and Conclusion
 
-The dataset is cross-sectional, and the model does not predict future hospital performance or establish causal relationships. Its predictors represent only a small part of the factors influencing healthcare quality. Its modest improvement over the baseline also highlights the limitations of relying on these characteristics alone.
+The dataset is cross-sectional and cannot establish causal relationships or predict future hospital performance. The model also uses a limited selection of hospital characteristics, and its modest improvement over the baseline highlights the challenges of predicting healthcare quality.
 
-This project demonstrated how data cleaning, exploratory analysis, visualisation and machine learning can be combined to investigate a real-world question. It also showed why model performance and limitations must be considered carefully.
+This project demonstrated how data cleaning, exploratory analysis, visualisation and machine learning can investigate real-world questions. Most importantly, it showed that responsible data science requires not only building models, but also interpreting their results critically.
 
-**Explore the notebook and visualisations:** [CMS Hospital Quality Analysis – GitHub](https://github.com/garciagonluis/quantitative-research-portfolio/tree/main/03_CMS_Hospital_Quality_Analysis)
+**Explore the project and code:** [Quantitative Research & Data Science Portfolio – GitHub](https://github.com/garciagonluis/quantitative-research-portfolio)
