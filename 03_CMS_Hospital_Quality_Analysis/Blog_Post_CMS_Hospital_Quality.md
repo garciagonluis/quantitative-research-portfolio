@@ -32,4 +32,4 @@ The dataset is cross-sectional and cannot establish causal relationships or pred
 
 This project demonstrated how data cleaning, exploratory analysis, visualisation and machine learning can investigate real-world questions. Most importantly, it showed that responsible data science requires not only building models, but also interpreting their results critically.
 
-**Explore the project and code:** [Quantitative Research & Data Science Portfolio – GitHub](https://github.com/garciagonluis/quantitative-research-portfolio)
+**Explore the project and code:** [Quantitative Research & Data Science Portfolio – GitHub](https://github.com/garciagonluis/quantitative-research-portfolio/tree/main/03_CMS_Hospital_Quality_Analysis)
