@@ -1,43 +1,47 @@
 # Can We Predict Hospital Quality Using Data Science?
 
-![Healthcare professional in a hospital corridor](sohidullah007-nurse.jpg)
+![Healthcare professional in a hospital corridor](sohidullah-nurse.jpg)
 
 *Image by [Sohidullah007](https://pixabay.com/users/sohidullah007-57409005/) from [Pixabay](https://pixabay.com/).*
 
-Hospital quality ratings matter to patients, healthcare professionals and policymakers. But can data science help us understand what distinguishes highly rated hospitals from lower-rated ones?
+Hospital quality ratings matter to patients and healthcare professionals. But what can hospital data reveal about the characteristics associated with higher-rated hospitals?
 
-For this project, I analysed the CMS Hospital General Information dataset, originally containing 5,435 records and 38 columns. Using Python and Google Colab, I explored hospital ownership, type, emergency services, geographical location and other institutional characteristics.
+Using the CMS Hospital General Information dataset, originally containing 5,435 records and 38 columns, I explored hospital ratings, ownership, emergency services and geographical characteristics.
 
-## 1. Which Features Matter?
+## 1. What Do Hospital Ratings Reveal?
 
-I developed a Random Forest classification model using five predictors: hospital type, ownership, emergency services, state and birthing-friendly designation.
+![Distribution of CMS hospital ratings](visualizations/step_04_rating_distribution.webp)
 
-The feature-importance analysis highlighted birthing-friendly designation (0.0418 and 0.0417), voluntary non-profit ownership (0.0348), proprietary ownership (0.0316), acute care hospital type (0.0270) and Indiana (0.0267).
+*Figure 1. Distribution of CMS hospital overall ratings.*
 
-These findings suggest that organisational, geographical and service-related characteristics contribute information to the model's predictions. However, predictive importance does not establish causation.
+Three- and four-star hospitals are the most common, while one-star hospitals are considerably less frequent. This suggests that the dataset contains hospitals across different quality categories, with relatively few at the lowest rating.
 
-## 2. What Unusual Insights Can We Find?
+## 2. Does Ownership Matter?
 
-The prominence of birthing-friendly designation and ownership categories raises interesting questions about how hospital characteristics relate to quality ratings. Geographical context may also matter, although these patterns do not prove that any characteristic determines hospital quality.
+![Hospital ownership and quality categories](visualizations/step_05a_ownership_quality.webp)
 
-## 3. How Accurate Is the Model?
+*Figure 2. High and Lower Quality proportions by hospital ownership.*
 
-Hospitals were classified as High Quality (four or five stars) or Lower Quality (one to three stars).
+The proportions vary considerably between ownership groups. Tribal and Veterans Health Administration hospitals show comparatively high High Quality proportions, while proprietary hospitals show a lower proportion. These differences are associations, not proof that ownership determines quality.
 
-![Hospital quality illustration](patternpictures-star.jpg)
+## 3. What About Emergency Services?
 
-*Image by [PatternPictures](https://pixabay.com/users/patternpictures-622877/) from [Pixabay](https://pixabay.com/).*
+![Emergency services and hospital quality](visualizations/step_05b_emergency_quality.webp)
 
-The model achieved **60.57% accuracy**, **52.86% precision**, **55.64% recall** and an **F1-score of 54.21%**. The majority-class baseline was 58.04%, representing a modest improvement of 2.52 percentage points.
+*Figure 3. Quality categories by emergency services availability.*
 
-## 4. What Happens in a Predictive Scenario?
+Interestingly, hospitals without emergency services show a higher High Quality proportion in this dataset. Hospital type and services offered may help explain this unexpected pattern.
 
-A hypothetical hospital profile received a **62.42% probability** of being classified as High Quality, compared with 37.58% for Lower Quality. This is an illustrative prediction, not an official CMS rating.
+## 4. Exploring a Prediction
 
-## Limitations and Conclusion
+![Hypothetical hospital quality prediction](visualizations/step_09_hypothetical_prediction.webp)
 
-The cross-sectional dataset cannot establish causation or predict future performance. The model also uses a limited selection of characteristics.
+*Figure 4. Predicted quality probabilities for a hypothetical hospital.*
 
-This project demonstrates how data cleaning, visualisation and machine learning can investigate healthcare quality. Responsible data science requires not only building models, but interpreting their results critically.
+The hypothetical profile received a 62.42% probability of High Quality. This is an illustrative prediction, not an official CMS rating.
 
-**Explore the project and code:** [Quantitative Research & Data Science Portfolio – GitHub](https://github.com/garciagonluis/quantitative-research-portfolio/tree/main/03_CMS_Hospital_Quality_Analysis)
+## Conclusion
+
+Hospital quality is influenced by a complex context that cannot be captured by a few characteristics. Visual analysis helps reveal patterns, challenge assumptions and encourage more informed interpretation.
+
+**Explore the project and code:** [CMS Hospital Quality Analysis – GitHub](https://github.com/garciagonluis/quantitative-research-portfolio/tree/main/03_CMS_Hospital_Quality_Analysis)
