@@ -1,6 +1,6 @@
 # Can We Predict Hospital Quality Using Data Science?
 
-![Healthcare professional in a hospital corridor](sohidullah007-nurse.webp)
+![Healthcare professional in a hospital corridor](sohidullah007-nurse.jpg)
 
 *Image by [Sohidullah007](https://pixabay.com/users/sohidullah007-57409005/) from [Pixabay](https://pixabay.com/).*
 
@@ -24,7 +24,7 @@ The prominence of birthing-friendly designation and ownership categories raises 
 
 Hospitals were classified as High Quality (four or five stars) or Lower Quality (one to three stars).
 
-![Hospital quality illustration](patternpictures-star.webp)
+![Hospital quality illustration](patternpictures-star.jpg)
 
 *Image by [PatternPictures](https://pixabay.com/users/patternpictures-622877/) from [Pixabay](https://pixabay.com/).*
 
