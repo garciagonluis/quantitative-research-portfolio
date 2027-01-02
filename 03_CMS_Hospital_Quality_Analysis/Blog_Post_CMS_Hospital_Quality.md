@@ -10,11 +10,17 @@ Using the CMS Hospital General Information dataset, originally containing 5,435 
 
 ## 1. What Do Hospital Ratings Reveal?
 
+For this analysis, hospitals were grouped into Lower Quality (one to three stars) and High Quality (four to five stars).
+
+![Hospital quality rating illustration](patternpictures-star.jpg)
+
+*Image by [PatternPictures](https://pixabay.com/users/patternpictures-622877/) from [Pixabay](https://pixabay.com/). This is an illustrative image, not an official CMS rating scale.*
+
 ![Distribution of CMS hospital ratings](visualizations/step_04_rating_distribution.png)
 
 *Figure 1. Distribution of CMS hospital overall ratings.*
 
-Three- and four-star hospitals are the most common, while one-star hospitals are considerably less frequent. This suggests that the dataset contains hospitals across different quality categories, with relatively few at the lowest rating.
+Three- and four-star hospitals are the most common, while one-star hospitals are considerably less frequent. This shows that the dataset includes a range of hospital ratings, although the lowest-rated category is less represented.
 
 ## 2. Does Ownership Matter?
 
@@ -30,7 +36,7 @@ The proportions vary considerably between ownership groups. Tribal and Veterans 
 
 *Figure 3. Quality categories by emergency services availability.*
 
-Interestingly, hospitals without emergency services show a higher High Quality proportion in this dataset. Hospital type and services offered may help explain this unexpected pattern.
+Interestingly, hospitals without emergency services show a higher High Quality proportion in this dataset. Hospital type and the services offered may help explain this unexpected pattern.
 
 ## 4. Exploring a Prediction
 
@@ -38,10 +44,10 @@ Interestingly, hospitals without emergency services show a higher High Quality p
 
 *Figure 4. Predicted quality probabilities for a hypothetical hospital.*
 
-The hypothetical profile received a 62.42% probability of High Quality. This is an illustrative prediction, not an official CMS rating.
+The hypothetical profile received a 62.42% probability of High Quality, compared with 37.58% for Lower Quality. This is an illustrative prediction, not an official CMS rating.
 
 ## Conclusion
 
-Hospital quality is influenced by a complex context that cannot be captured by a few characteristics. Visual analysis helps reveal patterns, challenge assumptions and encourage more informed interpretation.
+Hospital quality involves a complex context that cannot be captured by a few characteristics. Visual analysis helps reveal patterns, challenge assumptions and encourage more informed interpretation.
 
 **Explore the project and code:** [CMS Hospital Quality Analysis – GitHub](https://github.com/garciagonluis/quantitative-research-portfolio/tree/main/03_CMS_Hospital_Quality_Analysis)
