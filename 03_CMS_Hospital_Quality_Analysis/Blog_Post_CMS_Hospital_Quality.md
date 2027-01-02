@@ -12,7 +12,9 @@ Using the CMS Hospital General Information dataset, originally containing 5,435 
 
 For this analysis, hospitals were grouped into Lower Quality (one to three stars) and High Quality (four to five stars).
 
-<img src="patternpictures-star.jpg" alt="Hospital quality rating illustration" width="350">
+<div align="center">
+  <img src="patternpictures-star.jpg" alt="Hospital quality rating illustration" width="350">
+</div>
 
 *Image by [PatternPictures](https://pixabay.com/users/patternpictures-622877/) from [Pixabay](https://pixabay.com/). This is an illustrative image, not an official CMS rating scale.*
 
