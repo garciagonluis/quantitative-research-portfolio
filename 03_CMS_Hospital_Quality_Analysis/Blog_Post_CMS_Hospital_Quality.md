@@ -1,6 +1,6 @@
 # Can We Predict Hospital Quality Using Data Science?
 
-![Healthcare professional in a hospital corridor](sohidullah-nurse.jpg)
+![Healthcare professional in a hospital corridor](sohidullah007-nurse.jpg)
 
 *Image by [Sohidullah007](https://pixabay.com/users/sohidullah007-57409005/) from [Pixabay](https://pixabay.com/).*
 
@@ -10,7 +10,7 @@ Using the CMS Hospital General Information dataset, originally containing 5,435 
 
 ## 1. What Do Hospital Ratings Reveal?
 
-![Distribution of CMS hospital ratings](visualizations/step_04_rating_distribution.webp)
+![Distribution of CMS hospital ratings](visualizations/step_04_rating_distribution.png)
 
 *Figure 1. Distribution of CMS hospital overall ratings.*
 
@@ -18,7 +18,7 @@ Three- and four-star hospitals are the most common, while one-star hospitals are
 
 ## 2. Does Ownership Matter?
 
-![Hospital ownership and quality categories](visualizations/step_05a_ownership_quality.webp)
+![Hospital ownership and quality categories](visualizations/step_05a_ownership_quality.png)
 
 *Figure 2. High and Lower Quality proportions by hospital ownership.*
 
@@ -26,7 +26,7 @@ The proportions vary considerably between ownership groups. Tribal and Veterans 
 
 ## 3. What About Emergency Services?
 
-![Emergency services and hospital quality](visualizations/step_05b_emergency_quality.webp)
+![Emergency services and hospital quality](visualizations/step_05b_emergency_quality.png)
 
 *Figure 3. Quality categories by emergency services availability.*
 
@@ -34,7 +34,7 @@ Interestingly, hospitals without emergency services show a higher High Quality p
 
 ## 4. Exploring a Prediction
 
-![Hypothetical hospital quality prediction](visualizations/step_09_hypothetical_prediction.webp)
+![Hypothetical hospital quality prediction](visualizations/step_09_hypothetical_prediction.png)
 
 *Figure 4. Predicted quality probabilities for a hypothetical hospital.*
 
